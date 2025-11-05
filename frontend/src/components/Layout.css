@@ -1,0 +1,50 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 18px;
+  color: #1890ff;
+  cursor: pointer;
+}
+
+.nav-menu {
+  flex: 1;
+  border: none;
+  justify-content: center;
+}
+
+.user-actions {
+  display: flex;
+  align-items: center;
+}
+
+.app-content {
+  margin-top: 64px;
+  padding: 24px 0;
+}
+
+.content-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}

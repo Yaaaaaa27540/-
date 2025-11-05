@@ -1,0 +1,77 @@
+.sell-page {
+  padding: 20px 0;
+}
+
+.sell-form-card {
+  max-width: 100%;
+}
+
+.sell-form-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.sell-form-card .ant-form-item {
+  margin-bottom: 16px;
+}
+
+.sell-form-card .ant-input,
+.sell-form-card .ant-select,
+.sell-form-card .ant-input-number {
+  width: 100%;
+}
+
+.sell-form-card .ant-upload-drag {
+  border: 2px dashed #d9d9d9;
+  border-radius: 6px;
+  background: #fafafa;
+  transition: border-color 0.3s;
+}
+
+.sell-form-card .ant-upload-drag:hover {
+  border-color: #1890ff;
+}
+
+.sell-form-card .ant-upload-drag-icon {
+  color: #1890ff;
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.sell-form-card .ant-upload-text {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.sell-form-card .ant-upload-hint {
+  color: #666;
+  font-size: 14px;
+}
+
+.price-input .ant-input-number {
+  width: 100%;
+}
+
+.condition-option {
+  display: block;
+}
+
+.condition-option strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.condition-option div {
+  font-size: 12px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .sell-page {
+    padding: 12px 0;
+  }
+  
+  .sell-form-card {
+    margin: 0 -12px;
+  }
+}
